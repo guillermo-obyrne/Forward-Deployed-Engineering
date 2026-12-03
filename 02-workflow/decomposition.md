@@ -72,24 +72,24 @@
 |---|---|---|
 | Request email arrives from Marcus | Human | |
 | Chats Dana: "straight increase" | Delete | |
-| Atlas review | Automate | Likely Hybrid |
+| Atlas review | Automate | Hybrid: code reads Atlas, and an agent reads the request email for facts Atlas lacks, such as Ortega Freight. |
 | Goes back to the request to check | Delete | |
 | Ledger shows an unexplained issue | Human | |
-| Vault search under Harbor & Co: waiver missing | Automate | Code > Agent if code fails |
+| Vault search under Harbor & Co: waiver missing | Automate | Code searches a fixed folder for the entity name. It changes nothing, and an agent is used only if code finds nothing. |
 | Elena asks where the waiver is | Delete | |
-| Searches the former name and finds the waiver under Harbor Logistics | Automate | Code > Agent if code fails |
+| Searches the former name and finds the waiver under Harbor Logistics | Automate | Code finds the letter. Moving it stays human, because nobody owns that action and it clears the Ledger flag. |
 | Unsure whether she may move the letter, so leaves it | Delete | |
-| Checks Screen: NS-4491 is `review`. Lina phones asking to "note it and move on". | Automate | Code, only checks 3 statuses |
+| Checks Screen: NS-4491 is `review`. Lina phones asking to "note it and move on". | Automate | Code: three statuses with a fixed rule each. It quotes the status exactly and never sets it. |
 | Elena calls: reviews are hers, cleared in Northline | Delete | |
 | Drafts the memo in the Notes app first | Delete | ? - Use of Notes app isn't necessary (shadow system) |
 | Chats Elena to verify the entity | Delete | |
 | Re-reads the original email properly | Delete | |
 | Unclear what the memo requires | Delete | |
-| Checks for the subsidiary pack in Vault | Automate | Code |
-| Emails Marcus for the subsidiary pack | Automate | Agentic |
-| Starts the memo from last year's file | Automate | Agentic |
-| Memo does not match the files | Automate | Agent |
-| Checks calendar and builds a workback | Automate | Code if provided a delivery date |
+| Checks for the subsidiary pack in Vault | Automate | Code checks whether a pack exists for any subsidiary over 20% of revenue, a fixed rule from policy item 2. |
+| Emails Marcus for the subsidiary pack | Human | It goes to the client and is hard to undo, so the draft only flags the missing pack. |
+| Starts the memo from last year's file | Automate | An agent builds the draft from current records, not last year's file, so stale text such as "waiver on file" cannot carry over. |
+| Memo does not match the files | Automate | An agent compares the memo to Vault, Atlas, Ledger and Screen and lists each mismatch with where it is. |
+| Checks calendar and builds a workback | Automate | Code counts working days back from a committee date it is given. Dana still controls the slot. |
 | Priya signs and submits the memo (not observed) | Human | |
 | Elena reviews and returns or clears (not observed) | Human | |
 | Committee sits and Ruth writes the minute (not observed) | Human | |
