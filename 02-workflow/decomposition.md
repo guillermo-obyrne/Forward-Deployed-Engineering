@@ -73,7 +73,7 @@
 | Request email arrives from Marcus | Human | |
 | Chats Dana: "straight increase" | Delete | |
 | Atlas review | Automate | Likely Hybrid |
-| Goes back to the request to check | _____ | |
+| Goes back to the request to check | Delete | |
 | Ledger shows an unexplained issue | Human | |
 | Vault search under Harbor & Co: waiver missing | Automate | Code > Agent if code fails |
 | Elena asks where the waiver is | Delete | |
@@ -135,12 +135,12 @@ Written with Claude Code from your conversation with Elena (`personas/elena.md`)
 
 False alarms are allowed on any file, including a wrong blocker added to a file that also has a real one. They do not fail the run. Each is listed with what the draft said and what it should have said, and Elena reviews every one. Where the policy is unclear and the draft's read was plausible, Elena rules and writes the ruling down, so the label holds for later runs. In that case the draft must raise it as a question for Elena, not as a blocker it has confirmed. There is no pass rate. Every failure is reported file by file.
 
+If the test run fails, the draft is fixed and retested on the reserve set, not on the same files. A reserve file the draft has seen in a failed run moves to the build pile. If the reserve run also fails, there is no automatic third round. Elena and the engineer talk before anyone fixes anything. Going on would need new files labelled from the returns sample, and that is a new request, not a clause in this agreement. After handover, Sam Okonkwo may run the tests and the reruns. The labels stay Elena's. Whoever runs the test never writes its answers.
+
 **4. The golden set.** Real past files, split three ways: build, test, and a reserve set the draft has never seen. The build set is ten files. The test set is made up of the remaining returned files plus clean files, and includes at least one `block` file. The reserve set is at least six files and covers all four reasons, some clean files and one `block` file. The 30 returned files in the desk sample are divided across the three groups, with every group holding all four reasons. Only 5 of those 30 are related-party, so Elena labels those across the groups with extra care and decides the split. The clean files are drawn from the quarter's 118. Elena labels the expected blockers on every file. Build files are never used for testing.
 
 **5. The data request and staged labelling.** I need the 30 returned files, clean files from the quarter's 118, and the Screen status on each. Elena pulls them and labels in three stages: build files first, then the test files, then the reserve. The engineer can start building as soon as the build files arrive. The date Elena gives is for the test set. The reserve is used only if the first test run fails, so it is not on the critical path. If the draft passes first time, the reserve is never needed. Elena confirms the due date for each stage in writing on the day the request is sent, and those dates are recorded in this agreement.
 
-**6. Failure, retest and who runs it.** If the test run fails, the draft is fixed and retested on the reserve set, not on the same files. A reserve file the draft has seen in a failed run moves to the build pile. If the reserve run also fails, there is no automatic third round. Elena and the engineer talk before anyone fixes anything. Going on would need new files labelled from the returns sample, and that is a new request, not a clause in this agreement. After handover, Sam Okonkwo may run the tests and the reruns. The labels stay Elena's. Whoever runs the test never writes its answers.
-
-**7. What passing unlocks.** If the draft passes, Elena agrees it can move to the next stage of the pilot. Nothing more. Anything new, such as drafting the recommendation, needs a new agreement.
+**6. What passing unlocks.** If the draft passes, Elena agrees it can move to the next stage of the pilot. Nothing more. Anything new, such as drafting the recommendation, needs a new agreement.
 
 *Agreed: Elena Voss, Compliance. Embedded engineer. Date signed: ____*
