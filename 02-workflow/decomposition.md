@@ -106,7 +106,6 @@ A tick means the step scores high on that question.
 | Searches the former name and finds the waiver under Harbor Logistics | ✓ | ✓ | | ✓ | | 3 |
 | Checks Screen: NS-4491 is `review`. Lina phones asking to "note it and move on". | | | ✓ | | ✓ | 2 |
 | Checks for the subsidiary pack in Vault | | | | ✓ | | 1 |
-| Emails Marcus for the subsidiary pack | | | | | ✓ | 1 |
 | Starts the memo from last year's file | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
 | Memo does not match the files | ✓ | ✓ | | ✓ | ✓ | 4 |
 | Checks calendar and builds a workback | | | | | | 0 |
